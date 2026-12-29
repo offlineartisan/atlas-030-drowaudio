@@ -1,10 +1,16 @@
 # atlas-030-drowaudio
 
-dRowAudio plugin collection (distortion, filter, reverb, delay, etc.)
+**Clockwork chain** · Sequence echo, gates and repeated slices.
+
+![Atlas 030 Clockwork chain CLAP editor with Throw, Gate, Repeat and Bits controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [drowaudio/drowaudio](https://github.com/drowaudio/drowaudio) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — dRowAudio plugin collection (distortion, filter, reverb, delay, etc.)
 
 ## Download (Linux & macOS CLAP)
 
